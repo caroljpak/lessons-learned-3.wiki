@@ -1,0 +1,3 @@
+Welcome to the lessons-learned-3 wiki!
+
+The project comprises of five chapters...
